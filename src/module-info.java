@@ -1,0 +1,10 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module WindowHandling {
+	requires org.seleniumhq.selenium.api;
+	requires org.seleniumhq.selenium.edge_driver;
+}
